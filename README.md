@@ -1,16 +1,37 @@
-# virtualtradeapp
+samples, guidance on mobile development, and a full API reference.
 
-A new Flutter project.
+# Virtual Trade App
+
+A cross-platform trading simulation app built with Flutter.
+
+## Features
+
+- Simulated trading environment
+- Portfolio management
+- Market data visualization
+- Watchlist and order management
+- Responsive UI for mobile and web
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Clone the repository
+2. Run `flutter pub get`
+3. Use `flutter run` to start the app on your desired platform
 
-A few resources to get you started if this is your first Flutter project:
+## Folder Structure
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- `lib/` - Main application code
+- `android/`, `ios/`, `web/`, `macos/`, `linux/`, `windows/` - Platform-specific code
+- `test/` - Tests
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Secrets & Configuration
+
+- Store API keys and sensitive data in a `.env` file or similar, which is excluded from version control.
+
+## Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+
+## License
+
+[MIT](LICENSE)

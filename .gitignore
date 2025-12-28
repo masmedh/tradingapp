@@ -1,44 +1,64 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
 
-# IntelliJ related
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+.idea/
 *.iml
 *.ipr
 *.iws
-.idea/
+*.swp
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+# Android related
+**/android/**/local.properties
+**/android/**/app/key.properties
+**/android/**/app/google-services.json
+**/android/**/app/google-services.yaml
+**/android/**/app/google-services.plist
+**/android/**/app/keystore.jks
 
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
-.dart_tool/
-.flutter-plugins-dependencies
-.pub-cache/
-.pub/
-/build/
-/coverage/
+# iOS related
+**/ios/**/Runner/GeneratedPluginRegistrant.*
+**/ios/**/Flutter/Generated.xcconfig
+**/ios/**/Flutter/ephemeral/
+**/ios/**/Flutter/AppFrameworkInfo.plist
+**/ios/**/Runner.xcworkspace/
+**/ios/**/Pods/
+**/ios/**/Podfile.lock
+**/ios/**/Podfile
+**/ios/**/Runner/GoogleService-Info.plist
 
-# Symbolication related
-app.*.symbols
+# macOS related
+**/macos/**/Flutter/ephemeral/
+**/macos/**/Pods/
+**/macos/**/Podfile.lock
+**/macos/**/Podfile
 
-# Obfuscation related
-app.*.map.json
+# Web related
+**/web/**/icons/
 
+# Linux related
+**/linux/**/flutter/ephemeral/
+
+# Windows related
+**/windows/**/flutter/ephemeral/
+
+# VS Code
+.vscode/
+
+
+# Secrets
+.env
+!*.env.example
+secrets.json
+secrets.yaml
+
+# Others
+*.log
 # Android Studio will place build artifacts here
 /android/app/debug
 /android/app/profile
